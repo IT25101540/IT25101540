@@ -1,50 +1,74 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Theviya+%F0%9F%91%8B;Graphic+Designer+%7C+Video+Editor;IT+Undergraduate+%40+SLIIT)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Theviya+%F0%9F%91%8B;IT+Undergraduate+%40+SLIIT;Full-Stack+Developer;Java+%7C+Web+Dev+%7C+Open+Source)
+
+![Profile views](https://komarev.com/ghpvc/?username=IT25101540&color=6366f1&style=flat-square)
 
 </div>
 
 ---
 
-### 👨‍🎨 About Me
+### About me
 
-- 🎨 Creative professional blending **design & tech** since 2022
-- 📺 Specialise in commercial ads, print media & digital content
-- 🎓 Currently studying IT at **SLIIT** (Student ID: IT25101540)
-- 💻 Exploring full-stack development alongside design work
-- 🤝 Always open to collaborate on creative & tech projects
-- 🇱🇰 Based in **Sri Lanka**
-
----
-
-### 🎨 Design Tools
-
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobe-illustrator&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white)
-![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobe-after-effects&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+- IT undergraduate at **SLIIT** focused on software development `IT25101540`
+- Building full-stack projects with Java & modern web tech
+- Passionate about clean code and scalable systems
+- Exploring data structures, algorithms & backend development
+- Always open to collaborate on open-source & dev projects
+- Based in **Sri Lanka** 🇱🇰
 
 ---
 
-### 💻 Dev Stack
+---
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Connect
+
+**Personal**
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/thev1____?igshid=NTc4MTIwNjQ2YQ==)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/thevindu.thenura.9)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thevindu-thenura)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@thev1___?is_from_webapp=1&sender_device=pc)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/thevi____)
+[![Snapchat](https://img.shields.io/badge/Snapchat-FFFC00?style=flat-square&logo=snapchat&logoColor=black)](https://www.snapchat.com/add/thevindut)
+
+
+### Dev stack
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
-### 🔗 Connect With Me
+### Also into — creative side
 
-[![Behance](https://img.shields.io/badge/Behance-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://behance.net/mrtheviya1)
-[![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/mr.theviya)
+> Freelancing as **Mr. Theviya** since 2022 · [behance.net/mrtheviya1](https://behance.net/mrtheviya1)
+
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobe-photoshop&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobe-illustrator&logoColor=white)
+![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobe-premiere-pro&logoColor=white)
+![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobe-after-effects&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Student Developer Pack
+
+![GitHub Student](https://img.shields.io/badge/GitHub_Student-181717?style=flat-square&logo=github&logoColor=white)
+![SLIIT](https://img.shields.io/badge/SLIIT-003DA5?style=flat-square&logoColor=white)
+
+> Verified student at **SLIIT** — free access to:
+> GitHub Copilot · Canva Pro · JetBrains IDEs · Figma Pro · Namecheap Domain · Azure Credits
+
+---
+
+### GitHub stats
 
 <div align="center">
 
@@ -58,6 +82,7 @@
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=IT25101540&color=blueviolet&style=flat-square" alt="Profile views" />
-</div>
+### Connect
+
+[![Behance](https://img.shields.io/badge/Behance-1769ff?style=flat-square&logo=behance&logoColor=white)](https://behance.net/mrtheviya1)
+[![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/mr.theviya)
